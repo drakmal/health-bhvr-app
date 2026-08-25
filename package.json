@@ -10,6 +10,6 @@
     "vercel-build": "npm run build"
   },
   "devDependencies": {
-    "vite": "^7.2.4"
+    "vite": "^8.2.2"
   }
 }
